@@ -1,0 +1,86 @@
+﻿# Backend .NET
+**/bin/
+**/obj/
+.vs/
+**/TestResults/
+*.user
+*.suo
+
+# Angular
+node_modules/
+dist/
+.angular/
+coverage/
+*.log
+
+# Android
+.gradle/
+.kotlin/
+.idea/
+**/build/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Credenciais
+.env
+.env.*
+!.env.example
+secrets.json
+*.pfx
+*.pem
+*.key
+*service-account*.json
+
+# Base de dados
+*.mdf
+*.ldf
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+
+# Ficheiros locais
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip
+*.7z
+*.rar
+
+# Pastas de treino
+arquivo/
+ferramentas/
+defesa-preparacao/
+pipeline-treino/
+
+# Documentacao academica e evidencias
+frontend-web/docs/
+frontend-mobile/docs/
+*.pdf
+*.xlsx
+*.docx
+
+# Resultados de testes
+playwright-report/
+test-results/
+**/TestResults/
+
+# Configuracoes privadas
+google-services.json
+appsettings.Development.json
+appsettings.Local.json
+firebase-adminsdk*.json
+*service-account*.json
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Resultados locais
+frontend-mobile/e2e/resultados/
+frontend-mobile/e2e/desvios.csv
